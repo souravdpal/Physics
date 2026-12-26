@@ -10,6 +10,7 @@ future tools.
 
 - `gravity.py` - a simple Pygame simulation of a ball falling under gravity.
 - `snake.py` - a classic Snake game built with Pygame.
+- `snake_v2.py` - an improved Snake game implementation with additional features.
 - `simulations/double_pendulum.py` - a double pendulum physics simulation using RK4 integration and Matplotlib.
 
 This is a learning project and will grow as new physics concepts and
